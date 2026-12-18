@@ -921,7 +921,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1508002349}
         m_TargetAssemblyTypeName: cescena, Assembly-CSharp
-        m_MethodName: IrMenu
+        m_MethodName: Irgameplay
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
